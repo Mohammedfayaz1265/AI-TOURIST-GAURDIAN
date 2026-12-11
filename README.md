@@ -237,7 +237,7 @@ git clone https://github.com/Mohammedfayaz1265/AI-TOURIST-GAURDIAN.git
 ### 2. Open the Project
 
 ```bash
-cd AI-TOURIST-GAURDIAN
+cd [AI-TOURIST-GAURDIAN](https://ai-tourist-gaurdian.vercel.app/)
 ```
 
 ### 3. Install Dependencies
